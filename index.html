@@ -1,0 +1,2421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tanisha Jain | Finance & Valuation</title>
+
+<meta name="description"
+content="Tanisha Jain — MBA Finance candidate specializing in Financial Analysis, Financial Modeling, Valuation and Strategic Finance.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#07090d;
+    --card:#10141b;
+    --card2:#151a22;
+    --text:#f5f7fa;
+    --muted:#9ba4b2;
+    --border:rgba(255,255,255,.10);
+    --green:#8dff72;
+    --blue:#61d7ff;
+    --shadow:0 25px 80px rgba(0,0,0,.35);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Manrope",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font-family:inherit;
+    cursor:pointer;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(7,9,13,.72);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+}
+
+.navbar{
+    height:75px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:800;
+    letter-spacing:-2px;
+}
+
+.logo span{
+    color:var(--green);
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    color:var(--muted);
+    font-size:13px;
+    transition:.25s;
+}
+
+.nav-links a:hover{
+    color:var(--green);
+}
+
+.menu{
+    display:none;
+    font-size:24px;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    align-items:center;
+    gap:70px;
+    position:relative;
+    padding-top:100px;
+}
+
+.hero:before{
+    content:"";
+    position:absolute;
+    width:600px;
+    height:600px;
+    right:-250px;
+    top:80px;
+    background:radial-gradient(circle,
+        rgba(141,255,114,.12),
+        transparent 65%);
+    pointer-events:none;
+}
+
+.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:8px 13px;
+    border:1px solid var(--border);
+    background:var(--card);
+    border-radius:30px;
+    color:var(--muted);
+    font-family:"DM Mono";
+    font-size:10px;
+    margin-bottom:30px;
+}
+
+.dot{
+    width:7px;
+    height:7px;
+    background:var(--green);
+    border-radius:50%;
+    box-shadow:0 0 15px var(--green);
+}
+
+.eyebrow{
+    color:var(--green);
+    font-family:"DM Mono";
+    letter-spacing:2px;
+    font-size:11px;
+}
+
+.hero h1{
+    font-size:clamp(55px,7vw,92px);
+    line-height:.9;
+    letter-spacing:-6px;
+    margin:20px 0 30px;
+}
+
+.gradient{
+    background:linear-gradient(100deg,var(--green),var(--blue));
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero-description{
+    max-width:600px;
+    color:var(--muted);
+    line-height:1.8;
+    font-size:16px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    margin-top:35px;
+}
+
+.btn{
+    padding:14px 20px;
+    border-radius:8px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:13px;
+    font-weight:700;
+    transition:.25s;
+}
+
+.primary{
+    color:#071006;
+    background:var(--green);
+}
+
+.primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 40px rgba(141,255,114,.2);
+}
+
+.secondary{
+    border:1px solid var(--border);
+    background:var(--card);
+    color:var(--text);
+}
+
+.secondary:hover{
+    border-color:var(--green);
+    transform:translateY(-3px);
+}
+
+.hero-stats{
+    display:flex;
+    gap:50px;
+    margin-top:60px;
+}
+
+.stat strong{
+    display:block;
+    font-size:28px;
+}
+
+.stat span{
+    color:var(--muted);
+    font-size:9px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+/* FINANCE DASHBOARD */
+
+.dashboard{
+    position:relative;
+}
+
+.dashboard-card{
+    background:linear-gradient(145deg,
+        rgba(255,255,255,.07),
+        rgba(255,255,255,.015));
+    border:1px solid var(--border);
+    border-radius:22px;
+    padding:28px;
+    box-shadow:var(--shadow);
+    backdrop-filter:blur(20px);
+}
+
+.dashboard-top{
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+    font-family:"DM Mono";
+    font-size:9px;
+    letter-spacing:2px;
+}
+
+.dashboard-top span:last-child{
+    color:var(--green);
+}
+
+.big-metric{
+    margin-top:55px;
+}
+
+.big-metric span{
+    color:var(--muted);
+    font-size:12px;
+}
+
+.big-metric h3{
+    font-size:27px;
+    margin-top:5px;
+    color:var(--green);
+}
+
+.chart{
+    height:220px;
+    margin-top:20px;
+    position:relative;
+    border-bottom:1px solid var(--border);
+}
+
+.chart-grid{
+    position:absolute;
+    inset:0;
+    background:
+    repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 49px,
+        var(--border) 50px
+    );
+}
+
+svg{
+    width:100%;
+    height:100%;
+}
+
+.metrics{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-top:20px;
+}
+
+.metric{
+    border-top:1px solid var(--border);
+    padding-top:15px;
+}
+
+.metric span{
+    color:var(--muted);
+    font-family:"DM Mono";
+    font-size:9px;
+}
+
+.metric strong{
+    display:block;
+    margin-top:5px;
+    font-size:18px;
+}
+
+.float{
+    position:absolute;
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:13px 16px;
+    border-radius:9px;
+    font-size:11px;
+    font-weight:700;
+    box-shadow:var(--shadow);
+}
+
+.float.one{
+    top:30px;
+    right:-20px;
+}
+
+.float.two{
+    bottom:20px;
+    left:-25px;
+    color:var(--green);
+}
+
+/* SECTIONS */
+
+section{
+    padding:120px 0;
+    border-top:1px solid var(--border);
+}
+
+.section-label{
+    color:var(--green);
+    font-family:"DM Mono";
+    font-size:10px;
+    letter-spacing:2px;
+}
+
+.section-title{
+    font-size:clamp(40px,5vw,67px);
+    letter-spacing:-4px;
+    line-height:.98;
+    margin-top:18px;
+}
+
+.section-header{
+    margin-bottom:60px;
+}
+
+/* ABOUT */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:90px;
+}
+
+.about-text{
+    color:var(--muted);
+    line-height:1.9;
+}
+
+.about-text .large{
+    font-size:21px;
+    line-height:1.55;
+    color:var(--text);
+    margin-bottom:25px;
+}
+
+.about-text p{
+    margin-bottom:20px;
+}
+
+.about-highlight{
+    display:flex;
+    gap:15px;
+    padding:20px;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    margin-top:30px;
+}
+
+.about-highlight strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+.about-highlight span{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.6;
+}
+
+.about-cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.info-card{
+    min-height:200px;
+    padding:25px;
+    border:1px solid var(--border);
+    background:var(--card);
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    transition:.3s;
+}
+
+.info-card:hover{
+    transform:translateY(-6px);
+    border-color:var(--green);
+}
+
+.info-icon{
+    font-size:28px;
+    color:var(--green);
+    margin-bottom:auto;
+}
+
+.info-card h3{
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.info-card p{
+    color:var(--muted);
+    font-size:11px;
+    line-height:1.6;
+}
+
+/* EXPERIENCE */
+
+.experience{
+    background:
+    radial-gradient(circle at 80% 30%,
+    rgba(141,255,114,.05),
+    transparent 30%);
+}
+
+.experience-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.experience-header{
+    padding:35px;
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid var(--border);
+}
+
+.company{
+    color:var(--green);
+    font-family:"DM Mono";
+    font-size:10px;
+    letter-spacing:1px;
+}
+
+.experience-header h3{
+    font-size:30px;
+    margin:10px 0;
+}
+
+.experience-header p{
+    color:var(--muted);
+    font-size:12px;
+}
+
+.experience-body{
+    padding:35px;
+    display:grid;
+    grid-template-columns:1.5fr 1fr;
+    gap:70px;
+}
+
+.experience-body p{
+    color:var(--muted);
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+.experience-metrics{
+    display:flex;
+    flex-direction:column;
+}
+
+.exp-metric{
+    padding:18px 0;
+    border-bottom:1px solid var(--border);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.exp-metric strong{
+    color:var(--green);
+    font-size:30px;
+}
+
+.exp-metric span{
+    color:var(--muted);
+    font-size:11px;
+}
+
+/* PROJECTS */
+
+.project-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:40px;
+}
+
+.project-intro{
+    max-width:400px;
+    color:var(--muted);
+    line-height:1.7;
+    font-size:13px;
+}
+
+.filters{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin:35px 0;
+}
+
+.filter{
+    padding:9px 15px;
+    border-radius:20px;
+    border:1px solid var(--border);
+    color:var(--muted);
+    background:var(--card);
+    font-size:10px;
+}
+
+.filter.active,
+.filter:hover{
+    background:var(--green);
+    color:#071006;
+    border-color:var(--green);
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.project{
+    min-height:390px;
+    padding:28px;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:16px;
+    position:relative;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-6px);
+    border-color:rgba(141,255,114,.4);
+}
+
+.project-number{
+    position:absolute;
+    right:20px;
+    top:65px;
+    font-size:70px;
+    color:rgba(255,255,255,.04);
+    font-family:"DM Mono";
+}
+
+.project-icon{
+    width:50px;
+    height:50px;
+    border-radius:12px;
+    display:grid;
+    place-items:center;
+    background:rgba(141,255,114,.08);
+    color:var(--green);
+    font-family:"DM Mono";
+    font-size:10px;
+}
+
+.project-category{
+    display:block;
+    color:var(--green);
+    font-family:"DM Mono";
+    font-size:9px;
+    letter-spacing:1.5px;
+    margin-top:45px;
+}
+
+.project h3{
+    font-size:25px;
+    margin:10px 0;
+}
+
+.project p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.7;
+}
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-top:20px;
+}
+
+.tag{
+    background:var(--card2);
+    color:var(--muted);
+    padding:6px 9px;
+    border-radius:5px;
+    font-size:9px;
+}
+
+.project-bottom{
+    position:absolute;
+    bottom:20px;
+    left:28px;
+    right:28px;
+    padding-top:14px;
+    border-top:1px solid var(--border);
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+    font-size:9px;
+}
+
+/* SKILLS */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.skills-card{
+    background:var(--card);
+    border:1px solid var(--border);
+    padding:35px;
+    border-radius:15px;
+}
+
+.skills-card h3{
+    margin-bottom:30px;
+}
+
+.skill{
+    margin-bottom:23px;
+}
+
+.skill-head{
+    display:flex;
+    justify-content:space-between;
+    font-size:11px;
+    margin-bottom:8px;
+}
+
+.skill-head span:last-child{
+    color:var(--green);
+    font-family:"DM Mono";
+}
+
+.skill-bar{
+    height:5px;
+    background:var(--card2);
+    border-radius:5px;
+    overflow:hidden;
+}
+
+.skill-progress{
+    height:100%;
+    background:linear-gradient(90deg,var(--green),var(--blue));
+}
+
+.tools{
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+}
+
+.tool{
+    padding:12px 15px;
+    border:1px solid var(--border);
+    border-radius:8px;
+    color:var(--muted);
+    font-size:11px;
+}
+
+/* EDUCATION */
+
+.education-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:100px;
+}
+
+.timeline{
+    border-left:1px solid var(--border);
+}
+
+.timeline-item{
+    padding:0 0 45px 35px;
+    position:relative;
+}
+
+.timeline-dot{
+    width:9px;
+    height:9px;
+    background:var(--green);
+    border-radius:50%;
+    position:absolute;
+    left:-5px;
+    top:3px;
+    box-shadow:0 0 15px var(--green);
+}
+
+.timeline-date{
+    color:var(--green);
+    font-family:"DM Mono";
+    font-size:10px;
+}
+
+.timeline h3{
+    margin:9px 0;
+    font-size:18px;
+}
+
+.timeline p{
+    color:var(--muted);
+    font-size:12px;
+}
+
+.certifications{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:15px;
+    padding:30px;
+}
+
+.certifications h3{
+    margin-bottom:15px;
+}
+
+.certificate{
+    padding:18px 0;
+    border-bottom:1px solid var(--border);
+}
+
+.certificate strong{
+    display:block;
+    font-size:12px;
+}
+
+.certificate span{
+    display:block;
+    color:var(--muted);
+    font-size:10px;
+    margin-top:4px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievement{
+    display:grid;
+    grid-template-columns:80px 1fr auto;
+    gap:25px;
+    align-items:center;
+    padding:35px;
+    background:linear-gradient(
+        110deg,
+        rgba(141,255,114,.08),
+        var(--card)
+    );
+    border:1px solid rgba(141,255,114,.2);
+    border-radius:16px;
+    margin-bottom:15px;
+}
+
+.achievement-icon{
+    width:65px;
+    height:65px;
+    display:grid;
+    place-items:center;
+    border-radius:12px;
+    background:rgba(141,255,114,.08);
+    font-size:28px;
+    color:var(--green);
+}
+
+.achievement-label{
+    color:var(--green);
+    font-family:"DM Mono";
+    font-size:9px;
+    letter-spacing:1px;
+}
+
+.achievement h3{
+    margin:8px 0;
+    font-size:20px;
+}
+
+.achievement p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.6;
+}
+
+.year{
+    color:var(--green);
+    font-family:"DM Mono";
+}
+
+/* CONTACT */
+
+.contact{
+    min-height:75vh;
+    display:grid;
+    place-items:center;
+    text-align:center;
+}
+
+.contact h2{
+    font-size:clamp(48px,7vw,90px);
+    line-height:.95;
+    letter-spacing:-5px;
+    margin:20px 0;
+}
+
+.contact-description{
+    max-width:600px;
+    margin:auto;
+    color:var(--muted);
+    line-height:1.8;
+}
+
+.contact-buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:35px;
+}
+
+.contact-info{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-top:30px;
+    color:var(--muted);
+    font-family:"DM Mono";
+    font-size:10px;
+}
+
+/* FOOTER */
+
+footer{
+    border-top:1px solid var(--border);
+    padding:30px 0;
+}
+
+.footer-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-logo{
+    font-size:22px;
+    font-weight:800;
+}
+
+.footer-logo span{
+    color:var(--green);
+}
+
+.footer-text{
+    color:var(--muted);
+    font-size:10px;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(12px);
+    display:none;
+    place-items:center;
+    padding:20px;
+}
+
+.modal.show{
+    display:grid;
+}
+
+.modal-box{
+    width:min(650px,100%);
+    max-height:90vh;
+    overflow:auto;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:40px;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    top:18px;
+    right:18px;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:var(--card2);
+    border:1px solid var(--border);
+    color:var(--text);
+}
+
+.modal-box h2{
+    font-size:34px;
+    margin:12px 0;
+}
+
+.modal-box p{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+.modal-list{
+    margin-top:25px;
+}
+
+.modal-list div{
+    display:flex;
+    gap:10px;
+    padding:12px 0;
+    border-bottom:1px solid var(--border);
+    color:var(--muted);
+    font-size:13px;
+}
+
+.modal-list span{
+    color:var(--green);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        background:var(--card);
+        padding:25px;
+        flex-direction:column;
+        border-bottom:1px solid var(--border);
+    }
+
+    .nav-links.open{
+        display:flex;
+    }
+
+    .menu{
+        display:block;
+        background:none;
+        color:var(--text);
+        border:0;
+    }
+
+    .hero{
+        grid-template-columns:1fr;
+        padding-top:130px;
+    }
+
+    .hero-visual{
+        margin-top:30px;
+    }
+
+    .about-grid,
+    .skills-grid,
+    .education-grid{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+
+    .projects-grid{
+        grid-template-columns:1fr;
+    }
+
+    .experience-body{
+        grid-template-columns:1fr;
+    }
+
+    .project-header{
+        display:block;
+    }
+
+    .project-intro{
+        margin-top:20px;
+    }
+}
+
+@media(max-width:600px){
+
+    .container{
+        width:90%;
+    }
+
+    section{
+        padding:85px 0;
+    }
+
+    .hero h1{
+        font-size:55px;
+        letter-spacing:-4px;
+    }
+
+    .hero-stats{
+        gap:20px;
+    }
+
+    .hero-stats .stat strong{
+        font-size:21px;
+    }
+
+    .about-cards{
+        grid-template-columns:1fr;
+    }
+
+    .experience-header{
+        padding:25px;
+    }
+
+    .experience-body{
+        padding:25px;
+    }
+
+    .achievement{
+        grid-template-columns:1fr;
+    }
+
+    .year{
+        display:none;
+    }
+
+    .contact h2{
+        letter-spacing:-3px;
+    }
+
+    .contact-buttons{
+        flex-direction:column;
+    }
+
+    .footer-inner{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    .float{
+        display:none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="container navbar">
+
+<a href="#home" class="logo">TJ<span>.</span></a>
+
+<div class="nav-links" id="navLinks">
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</div>
+
+<button class="menu" onclick="toggleMenu()">☰</button>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="container hero" id="home">
+
+<div>
+
+<div class="badge">
+<span class="dot"></span>
+Open to Finance Opportunities
+</div>
+
+<div class="eyebrow">
+MBA FINANCE • ANALYSIS • VALUATION
+</div>
+
+<h1>
+Turning financial
+<br>
+<span class="gradient">data into decisions.</span>
+</h1>
+
+<p class="hero-description">
+I'm <strong>Tanisha Jain</strong>, an MBA Finance candidate focused on
+financial analysis, valuation, financial modelling and
+data-driven decision making.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn primary">
+Explore My Work →
+</a>
+
+<a href="resume.pdf" target="_blank" class="btn secondary">
+↓ View Resume
+</a>
+
+</div>
+
+<div class="hero-stats">
+
+<div class="stat">
+<strong>8.73</strong>
+<span>MBA CGPA</span>
+</div>
+
+<div class="stat">
+<strong>6+</strong>
+<span>Finance Projects</span>
+</div>
+
+<div class="stat">
+<strong>3+</strong>
+<span>Finance Areas</span>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FINANCE DASHBOARD -->
+
+<div class="dashboard">
+
+<div class="dashboard-card">
+
+<div class="dashboard-top">
+<span>FINANCIAL INSIGHT</span>
+<span>● LIVE ANALYSIS</span>
+</div>
+
+<div class="big-metric">
+<span>Portfolio Focus</span>
+<h3>DATA → INSIGHT</h3>
+</div>
+
+<div class="chart">
+
+<div class="chart-grid"></div>
+
+<svg viewBox="0 0 500 220" preserveAspectRatio="none">
+
+<polyline
+points="0,180 60,160 120,170 180,120 240,140 300,80 360,100 420,45 500,65"
+fill="none"
+stroke="#8dff72"
+stroke-width="4"
+/>
+
+</svg>
+
+</div>
+
+<div class="metrics">
+
+<div class="metric">
+<span>VALUATION</span>
+<strong>NPV</strong>
+</div>
+
+<div class="metric">
+<span>RETURN</span>
+<strong>IRR</strong>
+</div>
+
+<div class="metric">
+<span>RISK</span>
+<strong>WACC</strong>
+</div>
+
+</div>
+
+</div>
+
+<div class="float one">
+📊 Financial Analysis
+</div>
+
+<div class="float two">
+↗ Valuation
+</div>
+
+</div>
+
+</header>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="section-header">
+
+<div class="section-label">
+01 / ABOUT
+</div>
+
+<h2 class="section-title">
+Finance with a<br>
+business perspective.
+</h2>
+
+</div>
+
+
+<div class="about-grid">
+
+<div class="about-text">
+
+<p class="large">
+I combine financial analysis, valuation techniques and business
+understanding to turn complex financial information into
+actionable insights.
+</p>
+
+<p>
+Currently pursuing an MBA in Finance at Lovely Professional
+University, I have developed practical experience through
+financial modelling, company valuation, working capital analysis
+and financial performance assessment.
+</p>
+
+<p>
+My academic and project experience includes M&A valuation,
+investment feasibility, creditworthiness assessment and
+benchmarking of listed companies.
+</p>
+
+<div class="about-highlight">
+
+<div style="font-size:25px;color:#8dff72;">◆</div>
+
+<div>
+
+<strong>Finance + Corporate Governance</strong>
+
+<span>
+My CS Executive qualification complements my finance
+specialization with knowledge of corporate laws,
+finance and governance.
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="about-cards">
+
+<div class="info-card">
+
+<div class="info-icon">↗</div>
+
+<h3>Financial Analysis</h3>
+
+<p>
+Profitability, liquidity, solvency,
+efficiency and cash flow analysis.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<div class="info-icon">◈</div>
+
+<h3>Valuation</h3>
+
+<p>
+NPV, IRR, payback period,
+intrinsic value and M&A analysis.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<div class="info-icon">▣</div>
+
+<h3>Business Strategy</h3>
+
+<p>
+Benchmarking, working capital
+and strategic cost management.
+</p>
+
+</div>
+
+
+<div class="info-card">
+
+<div class="info-icon">★</div>
+
+<h3>Professional Growth</h3>
+
+<p>
+NISM, Investment Banking Workshop
+and CS Executive.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section class="experience" id="experience">
+
+<div class="container">
+
+<div class="section-header">
+
+<div class="section-label">
+02 / EXPERIENCE
+</div>
+
+<h2 class="section-title">
+Where analysis met<br>
+real business.
+</h2>
+
+</div>
+
+
+<div class="experience-card">
+
+<div class="experience-header">
+
+<div>
+
+<div class="company">
+IOL CHEMICALS & PHARMACEUTICALS LTD
+</div>
+
+<h3>Finance Intern</h3>
+
+<p>
+Ludhiana · June 2026 – July 2026
+</p>
+
+</div>
+
+<div style="font-size:45px;color:#8dff72;">
+◫
+</div>
+
+</div>
+
+
+<div class="experience-body">
+
+<div>
+
+<p>
+Evaluated six years of financial statements to assess liquidity,
+profitability, solvency, efficiency and cash flow, providing a
+holistic view of company performance.
+</p>
+
+<p>
+Developed a comprehensive financial model incorporating trend
+analysis, common-size statements and peer benchmarking against
+Laurus Labs and Granules India.
+</p>
+
+<p>
+Delivered analysis that revealed declining profitability despite
+stable revenue, assessed creditworthiness and supported
+recommendations based on comparative data.
+</p>
+
+</div>
+
+
+<div class="experience-metrics">
+
+<div class="exp-metric">
+<strong>6</strong>
+<span>Years Analysed</span>
+</div>
+
+<div class="exp-metric">
+<strong>3</strong>
+<span>Companies Compared</span>
+</div>
+
+<div class="exp-metric">
+<strong>5+</strong>
+<span>Analysis Areas</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="container">
+
+<div class="project-header">
+
+<div>
+
+<div class="section-label">
+03 / SELECTED WORK
+</div>
+
+<h2 class="section-title">
+Projects built<br>
+around numbers.
+</h2>
+
+</div>
+
+<p class="project-intro">
+A selection of finance, valuation, business analysis and strategy
+projects completed during my academic and professional journey.
+</p>
+
+</div>
+
+
+<div class="filters">
+
+<button class="filter active" onclick="filterProjects('all',this)">
+All
+</button>
+
+<button class="filter" onclick="filterProjects('valuation',this)">
+Valuation
+</button>
+
+<button class="filter" onclick="filterProjects('analysis',this)">
+Financial Analysis
+</button>
+
+<button class="filter" onclick="filterProjects('business',this)">
+Business
+</button>
+
+</div>
+
+
+<div class="projects-grid" id="projectGrid">
+
+
+<!-- PROJECT 1 -->
+
+<div class="project" data-category="valuation"
+onclick="openModal(
+'M&A Valuation Model',
+'Financial Modeling',
+[
+'Developed a financial model to evaluate the feasibility and value creation potential of an M&A transaction.',
+'Performed company valuation, synergy analysis and accretion/dilution assessment.',
+'Generated insights on deal value, shareholder impact and strategic fit.'
+]
+)">
+
+<div class="project-icon">M&A</div>
+
+<div class="project-number">01</div>
+
+<div class="project-category">
+VALUATION
+</div>
+
+<h3>M&A Valuation Model</h3>
+
+<p>
+Financial model evaluating merger feasibility, value creation,
+synergy potential and shareholder impact.
+</p>
+
+<div class="tags">
+
+<span class="tag">Financial Modeling</span>
+<span class="tag">Valuation</span>
+<span class="tag">M&A</span>
+
+</div>
+
+<div class="project-bottom">
+<span>May 2026</span>
+<span>View Case Study →</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 2 -->
+
+<div class="project" data-category="analysis"
+onclick="openModal(
+'IOL Chemicals Financial Analysis',
+'Financial Analysis',
+[
+'Evaluated six years of financial statements across liquidity, profitability, solvency, efficiency and cash flow.',
+'Developed trend analysis and common-size financial statements.',
+'Performed peer benchmarking against Laurus Labs and Granules India.',
+'Assessed creditworthiness and developed recommendations.'
+]
+)">
+
+<div class="project-icon">IOL</div>
+
+<div class="project-number">02</div>
+
+<div class="project-category">
+FINANCIAL ANALYSIS
+</div>
+
+<h3>IOL Chemicals Financial Analysis</h3>
+
+<p>
+Six-year financial performance and creditworthiness assessment
+developed during finance internship.
+</p>
+
+<div class="tags">
+<span class="tag">Ratio Analysis</span>
+<span class="tag">Creditworthiness</span>
+<span class="tag">Benchmarking</span>
+</div>
+
+<div class="project-bottom">
+<span>Jun–Jul 2026</span>
+<span>View Case Study →</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 3 -->
+
+<div class="project" data-category="valuation"
+onclick="openModal(
+'NMDC Steel Valuation Model',
+'Valuation',
+[
+'Analysed five years of financial statements.',
+'Reformulated financial statements and performed common-size and ratio analysis.',
+'Applied NPV, IRR and payback period techniques.',
+'Compared intrinsic and market value to support investment decision-making.'
+]
+)">
+
+<div class="project-icon">NMDC</div>
+
+<div class="project-number">03</div>
+
+<div class="project-category">
+VALUATION
+</div>
+
+<h3>NMDC Steel Valuation Model</h3>
+
+<p>
+Integrated financial valuation model using five years of financial
+statements and investment metrics.
+</p>
+
+<div class="tags">
+<span class="tag">NPV</span>
+<span class="tag">IRR</span>
+<span class="tag">Payback</span>
+</div>
+
+<div class="project-bottom">
+<span>Feb 2026</span>
+<span>View Case Study →</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 4 -->
+
+<div class="project" data-category="analysis"
+onclick="openModal(
+'Working Capital Analysis',
+'Financial Analysis',
+[
+'Analysed the working capital cycle of Dixon Technologies.',
+'Evaluated supplier credit terms and financing strategies.',
+'Identified operational efficiency drivers.',
+'Focused on inventory-to-cash conversion and financial stability.'
+]
+)">
+
+<div class="project-icon">WC</div>
+
+<div class="project-number">04</div>
+
+<div class="project-category">
+FINANCIAL ANALYSIS
+</div>
+
+<h3>Working Capital Analysis</h3>
+
+<p>
+Analysis of Dixon Technologies working capital cycle and
+operational efficiency.
+</p>
+
+<div class="tags">
+<span class="tag">Working Capital</span>
+<span class="tag">CCC</span>
+<span class="tag">Efficiency</span>
+</div>
+
+<div class="project-bottom">
+<span>Nov 2025</span>
+<span>View Case Study →</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 5 -->
+
+<div class="project" data-category="business"
+onclick="openModal(
+'Rootsy Branding Strategy',
+'Business Strategy',
+[
+'Conducted market research and feasibility analysis.',
+'Developed brand identity and target audience strategy.',
+'Created promotional campaigns using Instagram, WhatsApp and campus marketing.',
+'Generated sales through targeted marketing and sales execution.'
+]
+)">
+
+<div class="project-icon">R</div>
+
+<div class="project-number">05</div>
+
+<div class="project-category">
+BUSINESS STRATEGY
+</div>
+
+<h3>Rootsy Branding Strategy</h3>
+
+<p>
+Transformed an unbranded plant-based product into a
+market-ready brand.
+</p>
+
+<div class="tags">
+<span class="tag">Market Research</span>
+<span class="tag">Branding</span>
+<span class="tag">Strategy</span>
+</div>
+
+<div class="project-bottom">
+<span>Oct 2025</span>
+<span>View Case Study →</span>
+</div>
+
+</div>
+
+
+<!-- PROJECT 6 -->
+
+<div class="project" data-category="business"
+onclick="openModal(
+'Strategic Cost Management',
+'Target Costing',
+[
+'Applied target costing methodology to a posture-corrector smart band.',
+'Conducted competitor and survey analysis.',
+'Identified gaps in existing products.',
+'Proposed cost-efficient and user-friendly specifications.'
+]
+)">
+
+<div class="project-icon">SCM</div>
+
+<div class="project-number">06</div>
+
+<div class="project-category">
+TARGET COSTING
+</div>
+
+<h3>Strategic Cost Management</h3>
+
+<p>
+Target costing project focused on a posture-corrector
+smart band.
+</p>
+
+<div class="tags">
+<span class="tag">Target Costing</span>
+<span class="tag">Cost Management</span>
+<span class="tag">Research</span>
+</div>
+
+<div class="project-bottom">
+<span>Aug 2025</span>
+<span>View Case Study →</span>
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<div class="container">
+
+<div class="section-header">
+
+<div class="section-label">
+04 / CAPABILITIES
+</div>
+
+<h2 class="section-title">
+Tools I use to<br>
+solve problems.
+</h2>
+
+</div>
+
+
+<div class="skills-grid">
+
+<div class="skills-card">
+
+<h3>Finance & Analysis</h3>
+
+<div class="skill">
+
+<div class="skill-head">
+<span>Financial Analysis</span>
+<span>92%</span>
+</div>
+
+<div class="skill-bar">
+<div class="skill-progress" style="width:92%"></div>
+</div>
+
+</div>
+
+
+<div class="skill">
+
+<div class="skill-head">
+<span>Financial Modeling</span>
+<span>88%</span>
+</div>
+
+<div class="skill-bar">
+<div class="skill-progress" style="width:88%"></div>
+</div>
+
+</div>
+
+
+<div class="skill">
+
+<div class="skill-head">
+<span>Valuation</span>
+<span>86%</span>
+</div>
+
+<div class="skill-bar">
+<div class="skill-progress" style="width:86%"></div>
+</div>
+
+</div>
+
+
+<div class="skill">
+
+<div class="skill-head">
+<span>MS Excel</span>
+<span>90%</span>
+</div>
+
+<div class="skill-bar">
+<div class="skill-progress" style="width:90%"></div>
+</div>
+
+</div>
+
+
+<div class="skill">
+
+<div class="skill-head">
+<span>Power BI</span>
+<span>82%</span>
+</div>
+
+<div class="skill-bar">
+<div class="skill-progress" style="width:82%"></div>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="skills-card">
+
+<h3>Tools & Platforms</h3>
+
+<div class="tools">
+
+<span class="tool">MS Excel</span>
+<span class="tool">Power BI</span>
+<span class="tool">Tableau</span>
+<span class="tool">PowerPoint</span>
+<span class="tool">Canva</span>
+<span class="tool">Tally</span>
+
+</div>
+
+<h3 style="margin-top:45px;">
+Power Skills
+</h3>
+
+<div class="tools">
+
+<span class="tool">Time Management</span>
+<span class="tool">Problem Solving</span>
+<span class="tool">Leadership</span>
+<span class="tool">Decision Making</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<div class="container">
+
+<div class="section-header">
+
+<div class="section-label">
+05 / EDUCATION & CREDENTIALS
+</div>
+
+<h2 class="section-title">
+Building expertise<br>
+step by step.
+</h2>
+
+</div>
+
+
+<div class="education-grid">
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-date">
+AUG 2025 – PRESENT
+</div>
+
+<h3>
+Master of Business Administration – Finance
+</h3>
+
+<p>
+Lovely Professional University · CGPA: 8.73
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-date">
+AUG 2022 – MAY 2025
+</div>
+
+<h3>
+Bachelor of Commerce – Accounting & Finance (Hons.)
+</h3>
+
+<p>
+Shree Atam Vallabh Jain College · Ludhiana
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot"></div>
+
+<div class="timeline-date">
+APR 2021 – MAR 2022
+</div>
+
+<h3>
+Intermediate
+</h3>
+
+<p>
+Bhartiya Vidya Mandir Sr. Sec. School · 90%
+</p>
+
+</div>
+
+</div>
+
+
+<div class="certifications">
+
+<h3>
+Certifications
+</h3>
+
+
+<div class="certificate">
+<strong>
+NISM VA Mutual Fund Distributor Certificate
+</strong>
+<span>
+NISM · Mar 2026
+</span>
+</div>
+
+
+<div class="certificate">
+<strong>
+SEBI Investor Awareness Test
+</strong>
+<span>
+NISM · Sep 2025
+</span>
+</div>
+
+
+<div class="certificate">
+<strong>
+Investment Banking Workshop
+</strong>
+<span>
+Bank of New York · Aug 2025
+</span>
+</div>
+
+
+<div class="certificate">
+<strong>
+MS Excel, Tableau & Power BI
+</strong>
+<span>
+LPU · Aug 2025
+</span>
+</div>
+
+
+<div class="certificate">
+<strong>
+The Practical Marketer
+</strong>
+<span>
+LPU · Sep 2025
+</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+
+<section>
+
+<div class="container">
+
+<div class="section-header">
+
+<div class="section-label">
+06 / ACHIEVEMENTS
+</div>
+
+<h2 class="section-title">
+Milestones that<br>
+shaped my journey.
+</h2>
+
+</div>
+
+
+<div class="achievement">
+
+<div class="achievement-icon">
+★
+</div>
+
+<div>
+
+<div class="achievement-label">
+PROFESSIONAL ACHIEVEMENT
+</div>
+
+<h3>
+CS Executive Examination — Both Groups Cleared
+</h3>
+
+<p>
+Cleared the Company Secretary Executive level through ICSI,
+strengthening knowledge of corporate laws, finance and governance.
+</p>
+
+</div>
+
+<div class="year">
+2025
+</div>
+
+</div>
+
+
+<div class="achievement">
+
+<div class="achievement-icon">
+◆
+</div>
+
+<div>
+
+<div class="achievement-label">
+ACADEMIC ACHIEVEMENT
+</div>
+
+<h3>
+Young Achiever Award
+</h3>
+
+<p>
+Recognized for outstanding academic performance in the Class 12
+Board Examination.
+</p>
+
+</div>
+
+<div class="year">
+2022
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<div class="section-label">
+07 / LET'S CONNECT
+</div>
+
+<h2>
+Let's talk about
+<br>
+<span class="gradient">
+finance & opportunities.
+</span>
+</h2>
+
+<p class="contact-description">
+I'm interested in opportunities where financial analysis,
+valuation and strategic thinking can create measurable
+business impact.
+</p>
+
+<div class="contact-buttons">
+
+<a
+href="mailto:tanishajain315@gmail.com"
+class="btn primary">
+✉ Email Me
+</a>
+
+<a
+href="https://www.linkedin.com/in/tanisha-jain207"
+target="_blank"
+class="btn secondary">
+in LinkedIn
+</a>
+
+</div>
+
+<div class="contact-info">
+
+<span>
+tanishajain315@gmail.com
+</span>
+
+<span>•</span>
+
+<span>
+India
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-inner">
+
+<div>
+
+<div class="footer-logo">
+TJ<span>.</span>
+</div>
+
+<div class="footer-text">
+Finance • Valuation • Strategy
+</div>
+
+</div>
+
+<div class="footer-text">
+© 2026 Tanisha Jain · Built for the future of finance.
+</div>
+
+<a
+href="https://www.linkedin.com/in/tanisha-jain207"
+target="_blank">
+LinkedIn ↗
+</a>
+
+</div>
+
+</footer>
+
+
+<!-- PROJECT MODAL -->
+
+<div class="modal" id="modal">
+
+<div class="modal-box">
+
+<button class="close" onclick="closeModal()">
+×
+</button>
+
+<div class="section-label" id="modalCategory">
+</div>
+
+<h2 id="modalTitle">
+</h2>
+
+<p id="modalDescription">
+</p>
+
+<div class="modal-list" id="modalList">
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* MOBILE MENU */
+
+function toggleMenu(){
+
+    const nav = document.getElementById("navLinks");
+
+    nav.classList.toggle("open");
+
+}
+
+
+/* PROJECT FILTER */
+
+function filterProjects(category,button){
+
+    document.querySelectorAll(".filter").forEach(btn=>{
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    document.querySelectorAll(".project").forEach(project=>{
+
+        if(category === "all" ||
+           project.dataset.category === category){
+
+            project.style.display = "block";
+
+        }else{
+
+            project.style.display = "none";
+
+        }
+
+    });
+
+}
+
+
+/* PROJECT MODAL */
+
+function openModal(title,category,details){
+
+    document.getElementById("modal").classList.add("show");
+
+    document.getElementById("modalTitle").innerText = title;
+
+    document.getElementById("modalCategory").innerText =
+        category.toUpperCase();
+
+    document.getElementById("modalDescription").innerText =
+        "Key work and outcomes from this project:";
+
+    const list = document.getElementById("modalList");
+
+    list.innerHTML = "";
+
+    details.forEach(detail=>{
+
+        const item = document.createElement("div");
+
+        item.innerHTML =
+            `<span>✓</span><p>${detail}</p>`;
+
+        list.appendChild(item);
+
+    });
+
+}
+
+
+function closeModal(){
+
+    document.getElementById("modal")
+        .classList.remove("show");
+
+}
+
+
+/* CLOSE MODAL WHEN CLICKING OUTSIDE */
+
+document.getElementById("modal").addEventListener(
+    "click",
+    function(event){
+
+        if(event.target === this){
+
+            closeModal();
+
+        }
+
+    }
+);
+
+
+/* CLOSE MOBILE MENU AFTER CLICK */
+
+document.querySelectorAll(".nav-links a")
+.forEach(link=>{
+
+    link.addEventListener("click",()=>{
+
+        document
+        .getElementById("navLinks")
+        .classList.remove("open");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
